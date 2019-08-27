@@ -15,6 +15,10 @@ Probably worthwhile extensions:
 Other
 -----
 
+Interactive widgets and dashboards
+- https://ipywidgets.readthedocs.io/en/stable/index.html
+- https://github.com/QuantStack/voila
+
 How to get a better editor & IDE experience?
 - https://medium.com/@measurespace/combine-the-power-of-atom-and-jupyterlab-use-atom-to-run-and-edit-remote-files-just-like-55704975986a
 
