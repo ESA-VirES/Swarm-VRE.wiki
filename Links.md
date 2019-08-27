@@ -4,6 +4,7 @@ Extensions
 General info:
  - https://blog.jupyter.org/99-ways-to-extend-the-jupyter-ecosystem-11e5dab7c54
  - https://jupyterlab.readthedocs.io/en/stable/user/extensions.html
+ - https://github.com/mauhai/awesome-jupyterlab
 
 
 Probably worthwhile extensions:
