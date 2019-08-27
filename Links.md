@@ -16,6 +16,9 @@ Probably worthwhile extensions:
 Other
 -----
 
+Remake example repo as Jupyter Book
+- https://jupyter.org/jupyter-book/intro
+
 Interactive widgets and dashboards
 - https://ipywidgets.readthedocs.io/en/stable/index.html
 - https://github.com/QuantStack/voila
