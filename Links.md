@@ -11,7 +11,7 @@ Probably worthwhile extensions:
  - Table of contents https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/nbextensions/toc2/README.html
  - Jupytext https://github.com/mwouts/jupytext
  - Sharing notebooks https://github.com/OpenHumans/jupyter-gallery
-
+ - Direct link and load with git https://github.com/jupyterhub/nbgitpuller
 
 Other
 -----
