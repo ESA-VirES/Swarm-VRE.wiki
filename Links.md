@@ -42,8 +42,9 @@ Teaching & Learning Python
 Other JupyterHub projects
 -------------------------
 
-- Use for teaching data science at UC Berkeley:
+- Use for teaching data science "Data 8" at UC Berkeley:
   - https://data.berkeley.edu/academics/resources/data-science-education-workshops/2019-national-workshop-data-science-education
   - see in particular https://docs.google.com/presentation/d/10lJU5x0tsk28Gy_m17CA4IkQlMxEvWL23-f0DGnEOhQ/edit#slide=id.g3cff655692_1_50
-  - and their textbook https://www.inferentialthinking.com/chapters/intro.html
+  - and their textbook, https://www.inferentialthinking.com/chapters/intro.html
+  - and info on how to set up, http://data8.org/zero-to-data-8/deploy/course_logistics.html
 - http://pangeo.io/
