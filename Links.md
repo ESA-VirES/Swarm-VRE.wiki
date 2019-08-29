@@ -16,7 +16,7 @@ Probably worthwhile extensions:
 Other
 -----
 
-Remake example repo as Jupyter Book
+Remake example repo as Jupyter Book?
 - https://jupyter.org/jupyter-book/intro
 
 Interactive widgets and dashboards
@@ -38,3 +38,12 @@ Teaching & Learning Python
 
 - https://software-carpentry.org/lessons/
 - https://geo-python.github.io/2017/lessons/L1/A-taste-of-Python.html
+
+Other JupyterHub projects
+-------------------------
+
+- Use for teaching data science at UC Berkeley:
+  - https://data.berkeley.edu/academics/resources/data-science-education-workshops/2019-national-workshop-data-science-education
+  - see in particular https://docs.google.com/presentation/d/10lJU5x0tsk28Gy_m17CA4IkQlMxEvWL23-f0DGnEOhQ/edit#slide=id.g3cff655692_1_50
+  - and their textbook https://www.inferentialthinking.com/chapters/intro.html
+- http://pangeo.io/
