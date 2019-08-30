@@ -32,6 +32,10 @@ Reproducible science:
 - https://github.com/jupyterhub/binderhub
 - https://medium.com/@rrfd/cookiecutter-data-science-organize-your-projects-atom-and-jupyter-2be7862f487e
 
+Misc lists:
+- https://github.com/markusschanta/awesome-jupyter
+- https://github.com/quobit/awesome-python-in-education
+
 
 Teaching & Learning Python
 --------------------------
@@ -41,6 +45,8 @@ Teaching & Learning Python
 
 Other JupyterHub projects
 -------------------------
+
+Review of free options: https://www.dataschool.io/cloud-services-for-jupyter-notebook/
 
 - Use for teaching data science "Data 8" at UC Berkeley:
   - https://data.berkeley.edu/academics/resources/data-science-education-workshops/2019-national-workshop-data-science-education
