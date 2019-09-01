@@ -43,6 +43,12 @@ Teaching & Learning Python
 - https://software-carpentry.org/lessons/
 - https://geo-python.github.io/2017/lessons/L1/A-taste-of-Python.html
 
+Other teaching resources
+------------------------
+
+- https://simon-m-mudd.github.io/NMDM_book/
+- https://ourcodingclub.github.io/
+
 Other JupyterHub projects
 -------------------------
 
