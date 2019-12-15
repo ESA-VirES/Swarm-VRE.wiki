@@ -23,7 +23,8 @@ Investigate best option for holoviz setup https://holoviz.org/
 - Packages associated with holoviz
 
 # Python packages (research domain specific)
-Review them and round up at https://magneticearth.github.io/pages/software.html
+- Review them and round up at https://magneticearth.github.io/pages/software.html
+- See also https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
 
 
 # From Ask
