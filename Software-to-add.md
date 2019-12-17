@@ -26,6 +26,10 @@ Investigate best option for holoviz setup https://holoviz.org/
 - Review them and round up at https://magneticearth.github.io/pages/software.html
 - See also https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
 
+- http://docs.heliopy.org/en/stable/guide/installing.html `conda install -c conda-forge heliopy` (includes astropy)
+- https://pysat.readthedocs.io/en/latest/installation.html `pip install pysat` (check how NASA CDF is set up?)
+- https://chaosmagpy.readthedocs.io/en/stable/installation.html `pip install chaosmagpy`
+
 
 # From Ask
 good - not installed:
