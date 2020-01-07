@@ -1,4 +1,5 @@
 # Jupyter Extensions
+- RISE
 - nbgitpuller https://github.com/jupyterhub/nbgitpuller
   - to create links, see http://tljh.jupyter.org/en/latest/howto/content/nbgitpuller.html
 - Potentially various widgets https://jupyter.org/widgets
@@ -14,21 +15,44 @@ https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
 
 Investigate situation with linters for notebooks
 
-Investigate best option for holoviz setup https://holoviz.org/
+Investigate best option for holoviz setup https://holoviz.org/installation.html
 
 - jupyterlab-topbar-extension jupyterlab-system-monitor
 
 # Python packages (general)
 - intake
 - Packages associated with holoviz
+- geopandas
+
+available with conda / conda-forge / pyviz channels - which to choose?
+```
+bokeh
+nodejs
+```
 
 # Python packages (research domain specific)
-- Review them and round up at https://magneticearth.github.io/pages/software.html
-- See also https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
 
-- http://docs.heliopy.org/en/stable/guide/installing.html `conda install -c conda-forge heliopy` (includes astropy)
-- https://pysat.readthedocs.io/en/latest/installation.html `pip install pysat` (check how NASA CDF is set up?)
-- https://chaosmagpy.readthedocs.io/en/stable/installation.html `pip install chaosmagpy`
+(all available through pip)
+```
+chaosmagpy    https://github.com/ancklo/ChaosMagPy
+pysat         https://github.com/pysat/pysat        (check that NASA CDF is set up right)
+pytplot       https://github.com/MAVENSDC/pytplot
+ocbpy         https://github.com/aburrell/ocbpy
+apexpy        https://github.com/aburrell/apexpy
+aacgmv2       https://github.com/aburrell/aacgmv2
+```
+
+available through conda-forge or pip 
+```
+heliopy       https://github.com/heliopython/heliopy
+  but need to check what additional optional dependencies to include: http://docs.heliopy.org/en/stable/guide/installing.html
+spiceypy      https://github.com/AndrewAnnex/SpiceyPy
+```
+
+- Plan to review them and round up at https://magneticearth.github.io/pages/software.html
+- See also:
+  - https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
+  - http://heliopython.org/projects/
 
 
 # From Ask
