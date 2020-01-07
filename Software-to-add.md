@@ -1,7 +1,5 @@
 # Jupyter Extensions
 - RISE
-- nbgitpuller https://github.com/jupyterhub/nbgitpuller
-  - to create links, see http://tljh.jupyter.org/en/latest/howto/content/nbgitpuller.html
 - Potentially various widgets https://jupyter.org/widgets
   - need to review what options there are.. how to set up.. 
 https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
@@ -15,44 +13,119 @@ https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
 
 Investigate situation with linters for notebooks
 
-Investigate best option for holoviz setup https://holoviz.org/installation.html
+##### Available through conda-forge
+```
+rise                           https://github.com/damianavila/RISE
+```
+##### Available through pip
+```
+nbgitpuller                    https://github.com/jupyterhub/nbgitpuller
+                                - to create links, see http://tljh.jupyter.org/en/latest/howto/content/nbgitpuller.html
+```
 
-- jupyterlab-topbar-extension jupyterlab-system-monitor
+#### Install with `jupyter labextension install ...`
+https://github.com/jtpio/jupyterlab-topbar#installation
+```
+# container extension
+jupyter labextension install jupyterlab-topbar-extension
+
+# system metrics
+jupyter labextension install jupyterlab-system-monitor
+pip install nbresuse
+
+# custom text in the top bar
+jupyter labextension install jupyterlab-topbar-text
+
+# add a logout button
+jupyter labextension install jupyterlab-logout
+
+# theme toggling extension
+jupyter labextension install jupyterlab-theme-toggle
+```
 
 # Python packages (general)
-- intake
-- Packages associated with holoviz
-- geopandas
 
-available with conda / conda-forge / pyviz channels - which to choose?
+##### Available through conda
 ```
-bokeh
 nodejs
 ```
 
+##### Available through conda-forge
+
+```
+intake            https://github.com/intake/intake
+geopandas         https://github.com/geopandas/geopandas
+```
+
+holoviz provides a metapackage that is meant to help install the wide array of associated packages. Available on **pyviz** channel but could be an issue due to dependency max version requirements.
+```
+holoviz         https://holoviz.org/installation.html
+                https://github.com/holoviz/holoviz/blob/master/setup.cfg#L33
+```
+
+Its components can be installed from **conda-forge**:
+```
+holoviews
+hvplot
+datashader
+panel
+param
+pyct[cmd]      https://github.com/pyviz-dev/pyct
+netdf4
+fastparquet
+selenium
+```
+
+See also:
+ - https://pyviz.org/tools.html
+
+##### Already included (see list at bottom of page)
+(standard scipy, jupyter stack +...)
+```
+ipywidgets
+bokeh         https://github.com/bokeh/bokeh
+pandas
+xarray
+dask
+cartopy
+```
+
+
 # Python packages (research domain specific)
 
-(all available through pip)
+##### Available through pip
 ```
 chaosmagpy    https://github.com/ancklo/ChaosMagPy
-pysat         https://github.com/pysat/pysat        (check that NASA CDF is set up right)
+pysat         https://github.com/pysat/pysat
+              (need to check that NASA CDF is set up right)
 pytplot       https://github.com/MAVENSDC/pytplot
+              (requires nodejs & bokeh - these are covered in previous section)
 ocbpy         https://github.com/aburrell/ocbpy
-apexpy        https://github.com/aburrell/apexpy
 aacgmv2       https://github.com/aburrell/aacgmv2
 ```
 
-available through conda-forge or pip 
+##### Available through conda-forge or pip 
 ```
 heliopy       https://github.com/heliopython/heliopy
-  but need to check what additional optional dependencies to include: http://docs.heliopy.org/en/stable/guide/installing.html
+              (This includes astropy)
+               but need to check what additional optional dependencies to include: http://docs.heliopy.org/en/stable/guide/installing.html
 spiceypy      https://github.com/AndrewAnnex/SpiceyPy
 ```
 
+##### Already included
+```
+apexpy        https://github.com/aburrell/apexpy
+magpysv       https://github.com/gracecox/MagPySV
+pyamps        https://github.com/klaundal/pyAMPS
+spacepy       https://github.com/spacepy/spacepy
+```
+
 - Plan to review them and round up at https://magneticearth.github.io/pages/software.html
+  - make an "awesome list"?
 - See also:
   - https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
   - http://heliopython.org/projects/
+  - https://github.com/softwareunderground/awesome-open-geoscience
 
 
 # From Ask
