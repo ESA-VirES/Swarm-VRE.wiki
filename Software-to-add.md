@@ -1,6 +1,6 @@
 # Set up a similar local test environment:
 ```
-conda create --name py37_new -c conda-forge python=3.7 pip scipy jupyter jupyterlab xarray dask intake cartopy nodejs ipywidgets bokeh holoviews hvplot datashader panel param pyct[cmd] netcdf4 fastparquet selenium heliopy spiceypy rise tqdm numexpr Cython h5py hdf5storage jupyter joblib scikit-learn imagesize alabaster snowballstemmer babel docutils sphinxcontrib-websupport sphinx future soupsieve beautifulsoup4 lxml pyqtgraph logbook
+conda create --name py37_new -c conda-forge python=3.7 pip scipy jupyter jupyterlab xarray dask intake cartopy nodejs ipywidgets bokeh holoviews geoviews hvplot datashader panel param pyct[cmd] netcdf4 fastparquet selenium heliopy spiceypy rise tqdm numexpr Cython h5py hdf5storage jupyter joblib scikit-learn imagesize alabaster snowballstemmer babel docutils sphinxcontrib-websupport sphinx future soupsieve beautifulsoup4 lxml pyqtgraph logbook
 
 pip install viresclient chaosmagpy magpysv pyamps spacepy pysat pytplot ocbpy aacgmv2 nbgitpuller nbresuse
 
@@ -63,6 +63,7 @@ holoviz         https://holoviz.org/installation.html
 holoviz components can be installed individually  from **conda-forge**:
 ```
 holoviews
+geoviews
 hvplot
 datashader
 panel
