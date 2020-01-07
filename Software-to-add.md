@@ -1,3 +1,13 @@
+# Set up a similar local test environment:
+```
+conda create --name py37_new -c conda-forge python=3.7 pip scipy jupyter jupyterlab xarray dask intake cartopy nodejs ipywidgets bokeh holoviews hvplot datashader panel param pyct[cmd] netcdf4 fastparquet selenium heliopy spiceypy rise tqdm numexpr Cython h5py hdf5storage jupyter joblib scikit-learn imagesize alabaster snowballstemmer babel docutils sphinxcontrib-websupport sphinx future soupsieve beautifulsoup4 lxml pyqtgraph logbook
+
+pip install viresclient chaosmagpy magpysv pyamps spacepy pysat pytplot ocbpy aacgmv2 nbgitpuller nbresuse
+
+jupyter labextension install jupyterlab-topbar-extension jupyterlab-system-monitor @pyviz/jupyterlab_pyviz
+```
+(no eoxmagmod)
+
 # Jupyter Extensions
 - RISE
 - Potentially various widgets https://jupyter.org/widgets
@@ -32,27 +42,14 @@ jupyter labextension install jupyterlab-topbar-extension
 # system metrics
 jupyter labextension install jupyterlab-system-monitor
 pip install nbresuse
-
-# custom text in the top bar
-jupyter labextension install jupyterlab-topbar-text
-
-# add a logout button
-jupyter labextension install jupyterlab-logout
-
-# theme toggling extension
-jupyter labextension install jupyterlab-theme-toggle
 ```
 
-# Python packages (general)
-
-##### Available through conda
-```
-nodejs
-```
+# General packages
 
 ##### Available through conda-forge
 
 ```
+nodejs
 intake            https://github.com/intake/intake
 geopandas         https://github.com/geopandas/geopandas
 ```
@@ -63,7 +60,7 @@ holoviz         https://holoviz.org/installation.html
                 https://github.com/holoviz/holoviz/blob/master/setup.cfg#L33
 ```
 
-Its components can be installed from **conda-forge**:
+holoviz components can be installed individually  from **conda-forge**:
 ```
 holoviews
 hvplot
@@ -103,6 +100,7 @@ pytplot       https://github.com/MAVENSDC/pytplot
 ocbpy         https://github.com/aburrell/ocbpy
 aacgmv2       https://github.com/aburrell/aacgmv2
 ```
+Warning: pysat requires pandas<0.25
 
 ##### Available through conda-forge or pip 
 ```
@@ -118,6 +116,7 @@ apexpy        https://github.com/aburrell/apexpy
 magpysv       https://github.com/gracecox/MagPySV
 pyamps        https://github.com/klaundal/pyAMPS
 spacepy       https://github.com/spacepy/spacepy
+viresclient
 ```
 
 - Plan to review them and round up at https://magneticearth.github.io/pages/software.html
