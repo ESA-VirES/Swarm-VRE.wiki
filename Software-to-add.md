@@ -1,3 +1,12 @@
+```
+nbdime
+nbgitpuller
+nbval  https://github.com/computationalmodelling/nbval
+jupyterlab-flake8  https://github.com/mlshapiro/jupyterlab-flake8
+watermark   https://github.com/rasbt/watermark
+```
+
+
 # Set up a similar local test environment:
 ```
 conda create --name py37_new -c conda-forge python=3.7 pip scipy jupyter jupyterlab xarray dask intake cartopy nodejs ipywidgets bokeh holoviews geoviews hvplot datashader panel param pyct[cmd] netcdf4 fastparquet selenium heliopy spiceypy rise tqdm numexpr Cython h5py hdf5storage jupyter joblib scikit-learn imagesize alabaster snowballstemmer babel docutils sphinxcontrib-websupport sphinx future soupsieve beautifulsoup4 lxml pyqtgraph logbook
