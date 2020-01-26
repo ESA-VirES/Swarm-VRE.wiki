@@ -1,11 +1,10 @@
+quick notes for packages to look into:
 ```
-nbdime
-nbgitpuller
-nbval  https://github.com/computationalmodelling/nbval
-jupyterlab-flake8  https://github.com/mlshapiro/jupyterlab-flake8
-watermark   https://github.com/rasbt/watermark
+nbval               https://github.com/computationalmodelling/nbval
+jupyterlab-flake8   https://github.com/mlshapiro/jupyterlab-flake8
+watermark           https://github.com/rasbt/watermark
+jupytext            https://github.com/mwouts/jupytext/
 ```
-
 
 # Set up a similar local test environment:
 ```
@@ -118,6 +117,12 @@ heliopy       https://github.com/heliopython/heliopy
               (This includes astropy)
                but need to check what additional optional dependencies to include: http://docs.heliopy.org/en/stable/guide/installing.html
 spiceypy      https://github.com/AndrewAnnex/SpiceyPy
+```
+
+### Potential additions?
+
+```
+pyglow   https://github.com/timduly4/pyglow
 ```
 
 ##### Already included
