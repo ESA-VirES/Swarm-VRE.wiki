@@ -1,10 +1,10 @@
 # Packages to add (now?)
-```
-nbval          https://github.com/computationalmodelling/nbval
-watermark      https://github.com/rasbt/watermark
-nbgitpuller    https://github.com/jupyterhub/nbgitpuller
-chaosmagpy     https://github.com/ancklo/ChaosMagPy
-```
+
+> nbval          https://github.com/computationalmodelling/nbval  
+watermark      https://github.com/rasbt/watermark  
+nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
+chaosmagpy     https://github.com/ancklo/ChaosMagPy  
+
 
 # Set up a similar local test environment:
 ```
