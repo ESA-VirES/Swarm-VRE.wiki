@@ -1,9 +1,9 @@
-quick notes for packages to look into:
+# Packages to add (now?)
 ```
-nbval               https://github.com/computationalmodelling/nbval
-jupyterlab-flake8   https://github.com/mlshapiro/jupyterlab-flake8
-watermark           https://github.com/rasbt/watermark
-jupytext            https://github.com/mwouts/jupytext/
+nbval          https://github.com/computationalmodelling/nbval
+watermark      https://github.com/rasbt/watermark
+nbgitpuller    https://github.com/jupyterhub/nbgitpuller
+chaosmagpy     https://github.com/ancklo/ChaosMagPy
 ```
 
 # Set up a similar local test environment:
@@ -28,8 +28,8 @@ https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
 - Investigate:
   - nteract
   - plot.ly
-
-Investigate situation with linters for notebooks
+  - jupyterlab-flake8   https://github.com/mlshapiro/jupyterlab-flake8
+  - jupytext            https://github.com/mwouts/jupytext/
 
 ##### Available through conda-forge
 ```
@@ -38,7 +38,7 @@ rise                           https://github.com/damianavila/RISE
 ##### Available through pip
 ```
 nbgitpuller                    https://github.com/jupyterhub/nbgitpuller
-                                - to create links, see http://tljh.jupyter.org/en/latest/howto/content/nbgitpuller.html
+                                - to create links, see https://jupyterhub.github.io/nbgitpuller/link.html
 ```
 
 #### Install with `jupyter labextension install ...`
@@ -140,7 +140,8 @@ viresclient
   - https://github.com/ESA-VirES/VirES-Python-Client/wiki#related-projects
   - http://heliopython.org/projects/
   - https://github.com/softwareunderground/awesome-open-geoscience
-
+  - https://www.fatiando.org/#projects
+  - shtools.oca.eu/
 
 # From Ask
 good - not installed:
