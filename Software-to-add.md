@@ -1,6 +1,7 @@
 # Packages to add (now?)
 
-> nbval          https://github.com/computationalmodelling/nbval  
+> pytest  
+nbval          https://github.com/computationalmodelling/nbval  
 watermark      https://github.com/rasbt/watermark  
 nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
 chaosmagpy     https://github.com/ancklo/ChaosMagPy  
