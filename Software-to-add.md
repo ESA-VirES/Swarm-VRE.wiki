@@ -2,6 +2,7 @@
 
 > pytest  
 nbval          https://github.com/computationalmodelling/nbval  
+nbdime         https://github.com/jupyter/nbdime  
 watermark      https://github.com/rasbt/watermark  
 nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
 chaosmagpy     https://github.com/ancklo/ChaosMagPy  
