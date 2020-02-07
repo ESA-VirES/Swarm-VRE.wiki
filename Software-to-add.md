@@ -2,11 +2,11 @@
 
 > pytest  
 nbval          https://github.com/computationalmodelling/nbval  
-nbdime         https://github.com/jupyter/nbdime  
 watermark      https://github.com/rasbt/watermark  
 nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
 chaosmagpy     https://github.com/ancklo/ChaosMagPy  
 
+- to create nbgitpuller links, see https://jupyterhub.github.io/nbgitpuller/link.html
 
 # Set up a similar local test environment:
 ```
@@ -19,7 +19,7 @@ jupyter labextension install jupyterlab-topbar-extension jupyterlab-system-monit
 (no eoxmagmod)
 
 # Jupyter Extensions
-- RISE
+- RISE https://github.com/damianavila/RISE
 - Potentially various widgets https://jupyter.org/widgets
   - need to review what options there are.. how to set up.. 
 https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
@@ -32,18 +32,14 @@ https://ipywidgets.readthedocs.io/en/latest/examples/Widget%20Basics.html
   - plot.ly
   - jupyterlab-flake8   https://github.com/mlshapiro/jupyterlab-flake8
   - jupytext            https://github.com/mwouts/jupytext/
+  - nbdime         https://github.com/jupyter/nbdime 
+    - it's nice for viewing diffs, but clutters interface and potentially confusing 
+  - jupyterlab-github https://github.com/jupyterlab/jupyterlab-github 
+    - setting a github token to avoid rate-limiting is problematic
+    - not easy to copy nb's over to your own workspace
 
-##### Available through conda-forge
-```
-rise                           https://github.com/damianavila/RISE
-```
-##### Available through pip
-```
-nbgitpuller                    https://github.com/jupyterhub/nbgitpuller
-                                - to create links, see https://jupyterhub.github.io/nbgitpuller/link.html
-```
+- system cpu, ram usage:
 
-#### Install with `jupyter labextension install ...`
 https://github.com/jtpio/jupyterlab-topbar#installation
 ```
 # container extension
