@@ -74,8 +74,9 @@ hvplot
 datashader
 panel
 param
+colorcet
 pyct[cmd]      https://github.com/pyviz-dev/pyct
-netdf4
+netcdf4
 fastparquet
 selenium
 ```
