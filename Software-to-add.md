@@ -1,10 +1,6 @@
 # Packages to add (now?)
 
-> pytest  
-nbval          https://github.com/computationalmodelling/nbval  
-watermark      https://github.com/rasbt/watermark  
-nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
-chaosmagpy     https://github.com/ancklo/ChaosMagPy  
+> --
 
 - to create nbgitpuller links, see https://jupyterhub.github.io/nbgitpuller/link.html
 
@@ -50,6 +46,11 @@ jupyter labextension install jupyterlab-system-monitor
 pip install nbresuse
 ```
 
+Already included:
+```
+nbgitpuller    https://github.com/jupyterhub/nbgitpuller  
+```
+
 # General packages
 
 ##### Available through conda-forge
@@ -93,14 +94,18 @@ pandas
 xarray
 dask
 cartopy
+pytest
+pytest  
+nbval          https://github.com/computationalmodelling/nbval  
+watermark      https://github.com/rasbt/watermark  
 ```
+
 
 
 # Python packages (research domain specific)
 
 ##### Available through pip
 ```
-chaosmagpy    https://github.com/ancklo/ChaosMagPy
 pysat         https://github.com/pysat/pysat
               (need to check that NASA CDF is set up right)
 pytplot       https://github.com/MAVENSDC/pytplot
@@ -126,6 +131,7 @@ pyglow   https://github.com/timduly4/pyglow
 
 ##### Already included
 ```
+chaosmagpy     https://github.com/ancklo/ChaosMagPy  
 apexpy        https://github.com/aburrell/apexpy
 magpysv       https://github.com/gracecox/MagPySV
 pyamps        https://github.com/klaundal/pyAMPS
